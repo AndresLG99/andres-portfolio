@@ -1,0 +1,266 @@
+{
+  "defaultLanguage": "en",
+  "profile": {
+    "photo": "profile.jpeg",
+    "email": "andres.lopez.gamez@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/andrés-armando-lópez-gámez-456632239",
+    "documents": {
+      "en": "Andres_Lopez_Resume.pdf",
+      "es": "Andres_Lopez_CV.pdf"
+    }
+  },
+  "translations": {
+    "en": {
+      "nav": {
+        "about": "About",
+        "skills": "Skills",
+        "experience": "Experience",
+        "education": "Education"
+      },
+      "ui": {
+        "contact": "Contact",
+        "linkedin": "LinkedIn",
+        "share": "Share",
+        "copied": "Link copied",
+        "overviewEyebrow": "Professional Focus",
+        "overviewTitle": "Where finance, data and business decisions come together",
+        "skillsEyebrow": "Toolkit",
+        "skillsTitle": "Core skills",
+        "experienceEyebrow": "Career",
+        "experienceTitle": "Experience",
+        "educationEyebrow": "Background",
+        "educationTitle": "Education",
+        "download": "Download Resume"
+      },
+      "profile": {
+        "name": "Andres Lopez Gamez",
+        "title": "Financial & Data Analytics",
+        "location": "Guadalajara, Jalisco, Mexico",
+        "tagline": "Transforming Data into Better Decisions",
+        "summary": "Financial and data analytics professional with 3+ years of experience supporting financial, operational, and strategic decision-making through large-scale data analysis, forecasting, and performance reporting."
+      },
+      "skills": [
+        "Financial Analysis",
+        "Financial Reporting",
+        "Forecasting",
+        "Cost & Margin Analysis",
+        "Profitability Analysis",
+        "Variance Analysis",
+        "Data Analytics",
+        "Business Intelligence",
+        "KPI Tracking",
+        "Process Optimization",
+        "Internal Controls",
+        "Advanced Excel",
+        "SQL / BigQuery",
+        "SAP",
+        "Power BI",
+        "Python"
+      ],
+      "experience": [
+        {
+          "role": "Senior Asset Protection Specialist",
+          "company": "Walmart",
+          "period": "Jun 2026 – Present",
+          "bullets": [
+            "Perform nationwide financial and data analysis across 1,600+ stores and millions of records using BigQuery, SAP, and Excel, monitoring $900M+ MXN in weekly sales and identifying trends and risks affecting sales, shrink, inventory, and profitability.",
+            "Develop nationwide dashboards and optimize SQL queries, replacing resource-intensive Excel reporting processes and improving access to actionable insights for faster data-driven decision-making.",
+            "Analyze sales, shrink, purchases, inventory adjustments, and benefit programs across five stores to build forecasts, evaluate financial impact, and recommend strategies to increase sales and reduce losses.",
+            "Validate transactional and operational data to identify anomalies, inventory discrepancies, and integrity risks, translating findings into recommendations and action plans with Operations, Sales, HR, Data Analytics, and Legal."
+          ],
+          "achievements": [
+            "1,600+ stores analyzed",
+            "$900M+ MXN weekly sales monitored",
+            "Millions of records analyzed",
+            "5 stores directly supported"
+          ]
+        },
+        {
+          "role": "Construction Financial Analyst",
+          "company": "Grupo CASGO",
+          "period": "Nov 2023 – Mar 2025",
+          "bullets": [
+            "Performed financial analysis and forecasting on approximately $2.5M MXN in construction budgets using Excel.",
+            "Identified cost-saving opportunities across materials and labor through financial reporting.",
+            "Developed dashboards that improved reporting accuracy and visibility."
+          ]
+        },
+        {
+          "role": "BIM Coordinator",
+          "company": "Grupo CASGO",
+          "period": "Mar 2023 – Mar 2025",
+          "bullets": [
+            "Analyzed project data supporting approximately $600M MXN in construction projects using Revit and Excel.",
+            "Helped reduce rework by approximately 50% through improved BIM coordination and data-driven processes.",
+            "Coordinated teams and supported improvements in execution efficiency."
+          ]
+        },
+        {
+          "role": "Structural BIM Modeler",
+          "company": "Grupo CASGO",
+          "period": "Jun 2022 – Mar 2023",
+          "bullets": [
+            "Developed structural 3D models in Revit and supported concrete quantity takeoffs using Revit and Excel.",
+            "Collaborated with cost engineers to improve quantity visibility and project coordination."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "program": "Data Science Diploma",
+          "school": "Cornerstone International Community College of Canada",
+          "period": "May 2025 – Feb 2026"
+        },
+        {
+          "program": "B.Sc. Civil Engineering",
+          "school": "Universidad Autónoma de Guadalajara",
+          "period": "Aug 2018 – May 2022"
+        }
+      ],
+      "professionalFocus": [
+        {
+          "title": "Financial Analysis",
+          "description": "Forecasting, cost & margin analysis, profitability, and variance analysis."
+        },
+        {
+          "title": "Data Analytics",
+          "description": "SQL, BigQuery, Excel, and large-scale data analysis."
+        },
+        {
+          "title": "Business Intelligence",
+          "description": "KPI tracking, dashboards, and performance reporting."
+        },
+        {
+          "title": "Process Optimization",
+          "description": "Automation, internal controls, and data-driven improvement."
+        }
+      ]
+    },
+    "es": {
+      "nav": {
+        "about": "Resumen",
+        "skills": "Competencias",
+        "experience": "Experiencia",
+        "education": "Educación"
+      },
+      "ui": {
+        "contact": "Contacto",
+        "linkedin": "LinkedIn",
+        "share": "Compartir",
+        "copied": "Enlace copiado",
+        "overviewEyebrow": "Enfoque Profesional",
+        "overviewTitle": "Donde las finanzas, los datos y las decisiones de negocio convergen",
+        "skillsEyebrow": "Herramientas",
+        "skillsTitle": "Competencias clave",
+        "experienceEyebrow": "Trayectoria",
+        "experienceTitle": "Experiencia profesional",
+        "educationEyebrow": "Formación",
+        "educationTitle": "Educación",
+        "download": "Descargar CV"
+      },
+      "profile": {
+        "name": "Andrés López Gámez",
+        "title": "Análisis Financiero y de Datos",
+        "location": "Guadalajara, Jalisco, México",
+        "tagline": "Transformando Datos en Mejores Decisiones",
+        "summary": "Profesional de análisis financiero y de datos con más de 3 años de experiencia apoyando decisiones financieras, operativas y estratégicas mediante análisis de datos, forecasting y reporting."
+      },
+      "skills": [
+        "Análisis Financiero",
+        "Reportes Financieros",
+        "Forecasting",
+        "Análisis de Costos y Márgenes",
+        "Análisis de Rentabilidad",
+        "Análisis de Variaciones",
+        "Análisis de Datos",
+        "Business Intelligence",
+        "Seguimiento de KPI",
+        "Optimización de Procesos",
+        "Controles Internos",
+        "Excel Avanzado",
+        "SQL / BigQuery",
+        "SAP",
+        "Power BI",
+        "Python"
+      ],
+      "experience": [
+        {
+          "role": "Especialista Senior de Protección de Activos",
+          "company": "Walmart",
+          "period": "Jun 2026 – Actualidad",
+          "bullets": [
+            "Realización de análisis financieros y de datos a nivel nacional sobre más de 1,600 tiendas y millones de registros mediante BigQuery, SAP y Excel, monitoreando más de $900M MXN en ventas semanales e identificando tendencias y riesgos con impacto en ventas, merma, inventario y rentabilidad.",
+            "Desarrollo de dashboards nacionales y optimización de consultas SQL, sustituyendo procesos de reporting basados en archivos de Excel de gran tamaño y agilizando la toma de decisiones basada en datos.",
+            "Análisis de ventas, merma, compras, ajustes de inventario y programas de beneficios en cinco tiendas para desarrollar forecasts, evaluar impacto financiero y recomendar estrategias para incrementar ventas y reducir pérdidas.",
+            "Validación de datos transaccionales y operativos para identificar anomalías, diferencias de inventario y riesgos de integridad, generando recomendaciones y planes de acción en colaboración con Operaciones, Ventas, Recursos Humanos, Data Analytics y Legal."
+          ],
+          "achievements": [
+            "1,600+ tiendas analizadas",
+            "$900M+ MXN en ventas semanales monitoreadas",
+            "Millones de registros analizados",
+            "5 tiendas bajo seguimiento directo"
+          ]
+        },
+        {
+          "role": "Analista Financiero de Construcción",
+          "company": "Grupo CASGO",
+          "period": "Nov 2023 – Mar 2025",
+          "bullets": [
+            "Análisis financiero y forecasting sobre aproximadamente $2.5M MXN en presupuestos de obra utilizando Excel.",
+            "Identificación de oportunidades de ahorro en materiales y mano de obra mediante reportes financieros.",
+            "Desarrollo de dashboards que mejoraron la precisión de reportes y la visibilidad de información."
+          ]
+        },
+        {
+          "role": "Coordinador BIM",
+          "company": "Grupo CASGO",
+          "period": "Mar 2023 – Mar 2025",
+          "bullets": [
+            "Análisis de datos con impacto en aproximadamente $600M MXN en proyectos utilizando Revit y Excel.",
+            "Reducción aproximada del 50% en retrabajos mediante mejoras en coordinación BIM y procesos basados en datos.",
+            "Coordinación de equipos y apoyo en mejoras de eficiencia de ejecución."
+          ]
+        },
+        {
+          "role": "Modelador BIM Estructural",
+          "company": "Grupo CASGO",
+          "period": "Jun 2022 – Mar 2023",
+          "bullets": [
+            "Desarrollo de modelos estructurales 3D en Revit y apoyo en cuantificación de volúmenes de concreto mediante Revit y Excel.",
+            "Colaboración con ingenieros de costos para mejorar la visibilidad de cantidades y la coordinación del proyecto."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "program": "Diplomado en Data Science",
+          "school": "Cornerstone International Community College of Canada",
+          "period": "May 2025 – Feb 2026"
+        },
+        {
+          "program": "Ingeniería Civil",
+          "school": "Universidad Autónoma de Guadalajara",
+          "period": "Ago 2018 – May 2022"
+        }
+      ],
+      "professionalFocus": [
+        {
+          "title": "Análisis Financiero",
+          "description": "Forecasting, análisis de costos y márgenes, rentabilidad y variaciones."
+        },
+        {
+          "title": "Análisis de Datos",
+          "description": "SQL, BigQuery, Excel y análisis de datos a gran escala."
+        },
+        {
+          "title": "Business Intelligence",
+          "description": "Seguimiento de KPIs, dashboards y reporteo de desempeño."
+        },
+        {
+          "title": "Optimización de Procesos",
+          "description": "Automatización, controles internos y mejora basada en datos."
+        }
+      ]
+    }
+  }
+}

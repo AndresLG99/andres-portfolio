@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>Andres Lopez Gamez — Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav glass">
+  <div class="brand">AL</div>
+  <nav>
+    <button data-target="about" id="navAbout"></button>
+    <button data-target="skills" id="navSkills"></button>
+    <button data-target="experience" id="navExperience"></button>
+    <button data-target="education" id="navEducation"></button>
+  </nav>
+  <div class="lang-toggle" aria-label="Language selector">
+    <button class="lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="es">ES</button>
+  </div>
+</header>
+
+<main>
+<section class="hero glass">
+  <div>
+    <span class="eyebrow" id="title"></span>
+    <h1 id="name"></h1>
+    <p class="tagline" id="tagline"></p>
+    <p class="summary" id="summary"></p>
+    <div class="actions">
+      <a id="emailBtn" class="btn primary"></a>
+      <a id="linkedinBtn" class="btn secondary" target="_blank" rel="noopener noreferrer"></a>
+      <a id="downloadBtn" class="btn secondary" download></a>
+      <button id="shareBtn" class="btn secondary"></button>
+    </div>
+  </div>
+  <div class="orb"><img id="profilePhoto" alt="Profile photo"></div>
+</section>
+
+<section id="about" class="section">
+  <span class="eyebrow" id="overviewEyebrow"></span>
+  <h2 id="overviewTitle"></h2>
+  <div id="professionalFocusList" class="focus-grid"></div>
+</section>
+
+<section id="skills" class="section">
+  <span class="eyebrow" id="skillsEyebrow"></span>
+  <h2 id="skillsTitle"></h2>
+  <div id="skillsList" class="chips"></div>
+</section>
+
+<section id="experience" class="section">
+  <span class="eyebrow" id="experienceEyebrow"></span>
+  <h2 id="experienceTitle"></h2>
+  <div id="experienceList" class="stack"></div>
+</section>
+
+<section id="education" class="section">
+  <span class="eyebrow" id="educationEyebrow"></span>
+  <h2 id="educationTitle"></h2>
+  <div id="educationList" class="stack"></div>
+</section>
+</main>
+
+<footer id="footerText"></footer>
+<script src="app.js"></script>
+</body>
+</html>
