@@ -34,7 +34,7 @@
       },
       "profile": {
         "name": "Andres Lopez Gamez",
-        "title": "Financial & Data Analytics",
+        "title":"Data\u0020Analyst\u0020—\u0020SQL\u0020·\u0020BigQuery\u0020·\u0020Python\u0020·\u0020Power\u0020BI",
         "location": "Guadalajara, Jalisco, Mexico",
         "tagline": "Transforming Data into Better Decisions",
         "summary": "Financial and data analytics professional with 3+ years of experience supporting financial, operational, and strategic decision-making through large-scale data analysis, forecasting, and performance reporting."
@@ -76,11 +76,11 @@
           ]
         },
         {
-          "role": "Construction Financial Analyst",
+          "role":"Budget\u0020Control\u0020Analyst",
           "company": "Grupo CASGO",
           "period": "Nov 2023 – Mar 2025",
           "bullets": [
-            "Performed financial analysis and forecasting on approximately $2.5M MXN in construction budgets using Excel.",
+"Primary\u0020role\u0020from\u0020Nov\u00202023,\u0020held\u0020concurrently\u0020with\u0020the\u0020BIM\u0020Coordinator\u0020role,\u0020which\u0020became\u0020secondary.",            "Performed financial analysis and forecasting on approximately $2.5M MXN in construction budgets using Excel.",
             "Identified cost-saving opportunities across materials and labor through financial reporting.",
             "Developed dashboards that improved reporting accuracy and visibility."
           ]
@@ -90,7 +90,7 @@
           "company": "Grupo CASGO",
           "period": "Mar 2023 – Mar 2025",
           "bullets": [
-            "Analyzed project data supporting approximately $600M MXN in construction projects using Revit and Excel.",
+"Primary\u0020role\u0020Mar–Nov\u00202023;\u0020secondary\u0020role\u0020afterwards,\u0020in\u0020parallel\u0020with\u0020the\u0020Budget\u0020Control\u0020Analyst\u0020position.",            "Analyzed project data supporting approximately $600M MXN in construction projects using Revit and Excel.",
             "Helped reduce rework by approximately 50% through improved BIM coordination and data-driven processes.",
             "Coordinated teams and supported improvements in execution efficiency."
           ]
@@ -160,7 +160,7 @@
       },
       "profile": {
         "name": "Andrés López Gámez",
-        "title": "Análisis Financiero y de Datos",
+        "title":"Analista\u0020de\u0020Datos\u0020—\u0020SQL\u0020·\u0020BigQuery\u0020·\u0020Python\u0020·\u0020Power\u0020BI",
         "location": "Guadalajara, Jalisco, México",
         "tagline": "Transformando Datos en Mejores Decisiones",
         "summary": "Profesional de análisis financiero y de datos con más de 3 años de experiencia apoyando decisiones financieras, operativas y estratégicas mediante análisis de datos, forecasting y reporting."
@@ -202,11 +202,11 @@
           ]
         },
         {
-          "role": "Analista Financiero de Construcción",
+          "role":"Analista\u0020de\u0020Control\u0020Presupuestal",
           "company": "Grupo CASGO",
           "period": "Nov 2023 – Mar 2025",
           "bullets": [
-            "Análisis financiero y forecasting sobre aproximadamente $2.5M MXN en presupuestos de obra utilizando Excel.",
+"Rol\u0020principal\u0020desde\u0020nov\u00202023,\u0020concurrente\u0020con\u0020el\u0020rol\u0020de\u0020Coordinador\u0020BIM,\u0020que\u0020pasó\u0020a\u0020secundario.",            "Análisis financiero y forecasting sobre aproximadamente $2.5M MXN en presupuestos de obra utilizando Excel.",
             "Identificación de oportunidades de ahorro en materiales y mano de obra mediante reportes financieros.",
             "Desarrollo de dashboards que mejoraron la precisión de reportes y la visibilidad de información."
           ]
@@ -216,7 +216,7 @@
           "company": "Grupo CASGO",
           "period": "Mar 2023 – Mar 2025",
           "bullets": [
-            "Análisis de datos con impacto en aproximadamente $600M MXN en proyectos utilizando Revit y Excel.",
+"Rol\u0020principal\u0020mar–nov\u00202023;\u0020rol\u0020secundario\u0020después,\u0020en\u0020paralelo\u0020al\u0020puesto\u0020de\u0020Analista\u0020de\u0020Control\u0020Presupuestal.",            "Análisis de datos con impacto en aproximadamente $600M MXN en proyectos utilizando Revit y Excel.",
             "Reducción aproximada del 50% en retrabajos mediante mejoras en coordinación BIM y procesos basados en datos.",
             "Coordinación de equipos y apoyo en mejoras de eficiencia de ejecución."
           ]
