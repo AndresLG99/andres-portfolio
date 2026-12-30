@@ -64,7 +64,7 @@
           "period": "Jun 2026 – Present",
           "bullets": [
             "Perform nationwide financial and data analysis across 1,600+ stores and millions of records using BigQuery, SAP, and Excel, monitoring $900M+ MXN in weekly sales and identifying trends and risks affecting sales, shrink, inventory, and profitability.",
-            "Design nationwide dashboards and KPI reporting that automated recurring analysis and reporting processes, cutting their execution time from a full workday to under 10 minutes and improving stakeholder access to validated, up-to-date data.",
+            "Design nationwide dashboards and KPI reporting that automated recurring analysis and reporting processes, cutting 5+ reports that each took a full workday to under 10 minutes in total through AI orchestration, and improving stakeholder access to validated, up-to-date data.",
             "Analyze sales, shrink, purchases, inventory adjustments, and benefit programs across five stores to build forecasts, evaluate financial impact, and recommend strategies to increase sales and reduce losses.",
             "Validate transactional and operational data to identify anomalies, inventory discrepancies, and integrity risks, translating findings into recommendations and action plans with Operations, Sales, HR, Data Analytics, and Legal."
           ],
@@ -190,7 +190,7 @@
           "period": "Jun 2026 – Actualidad",
           "bullets": [
             "Realización de análisis financieros y de datos a nivel nacional sobre más de 1,600 tiendas y millones de registros mediante BigQuery, SAP y Excel, monitoreando más de $900M MXN en ventas semanales e identificando tendencias y riesgos con impacto en ventas, merma, inventario y rentabilidad.",
-            "Diseño dashboards nacionales y reporting de KPI que automatizaron procesos recurrentes de análisis y entregables, reduciendo su tiempo de ejecución de una jornada laboral completa a menos de 10 minutos, y mejoraron el acceso de los stakeholders a datos validados y actualizados.",
+            "Diseño dashboards nacionales y reporting de KPI que automatizaron procesos recurrentes de análisis y entregables, reduciendo más de 5 reportes que tomaban una jornada laboral completa cada uno a menos de 10 minutos en total mediante orquestación con IA, y mejoraron el acceso de los stakeholders a datos validados y actualizados.",
             "Análisis de ventas, merma, compras, ajustes de inventario y programas de beneficios en cinco tiendas para desarrollar forecasts, evaluar impacto financiero y recomendar estrategias para incrementar ventas y reducir pérdidas.",
             "Validación de datos transaccionales y operativos para identificar anomalías, diferencias de inventario y riesgos de integridad, generando recomendaciones y planes de acción en colaboración con Operaciones, Ventas, Recursos Humanos, Data Analytics y Legal."
           ],
